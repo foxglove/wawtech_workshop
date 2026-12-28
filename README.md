@@ -2,7 +2,7 @@
 
 Workshop materials for **From Teleop to Policy**: record teleoperation demos on a Seeed reBot B601 arm (DM motors) with a reBot Arm 102 leader and a wrist UVC camera (an Orbbec Gemini 305 front camera is optional), curate episodes in a Foxglove dataset, convert them to a LeRobot v3 dataset, and train ACT.
 
-Camera and arm behaviour is **unverified on hardware**. Everything here runs offline in tests: the Orbbec plugin with a fake backend, the recorder with a fake follower and leader, the uploader with a fake Foxglove client, and the converter with recorded and synthetic MCAP files.
+**What has run on hardware:** the 67 butter episodes were recorded on the reBot B601 with the reBot Arm 102 leader and the wrist camera, and the ACT policy trained on them picks up the butter with plain `lerobot-rollout` (see [Run a policy on the arm](#run-a-policy-on-the-arm)). **Not verified on hardware:** recording with the protobuf camera video, which came after those episodes, and the optional Orbbec front camera. The tests run offline, with a fake follower, leader, Orbbec backend and Foxglove client, and with recorded and synthetic MCAP files.
 
 ## Setup
 
